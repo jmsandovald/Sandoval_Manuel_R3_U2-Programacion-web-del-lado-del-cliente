@@ -1,0 +1,49 @@
+
+body {
+    background-color: #1f4061;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+
+/* Selector de ID */
+#contenedor-formulario {
+    background-color: #db913d;
+    padding: 10px;
+    border-radius: 12px;
+    border: 5px solid #f52525;
+    width: 450px;
+}
+
+h1 {
+    font-size: 24px;
+    color: #101214;
+    text-align: center;
+}
+
+.campo {
+    margin-bottom: 10px;
+}
+
+input[type="text"], 
+input[type="email"], 
+input[type="password"], 
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: .5px solid #ced4da;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+#btn-registro {
+    background-color: #2b7ed6;
+    color: white;
+    border: none;
+    padding: 20px;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}

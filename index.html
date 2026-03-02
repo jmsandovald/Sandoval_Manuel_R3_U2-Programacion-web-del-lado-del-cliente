@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Reto 3 - Registro UVEG</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="contenedor-formulario">
+        <h1>Registro de la persona Usuaria</h1>
+        <form method="post">
+            <div class="campo">
+                <label for="nombre">Nombre:</label> <input type="text" id="nombre" name="nombre" required> </div>
+
+            <div class="campo">
+                <label for="apellido">Apellido:</label>
+                <input type="text" id="apellido" name="apellido" required>
+            </div>
+
+            <div class="campo">
+                <label for="correo">Correo Electrónico:</label>
+                <input type="email" id="correo" name="correo" required>
+            </div>
+
+            <div class="campo">
+                <label for="pass">Contraseña:</label>
+                <input type="password" id="pass" name="pass" required>
+            </div>
+
+            <div class="campo">
+                <label for="bio">Describete::</label>
+                <textarea id="bio" name="bio" rows="4"></textarea>
+            </div>
+
+            <div class="intereses-box">
+                <label>Intereses:</label> <input type="checkbox" id="tec" name="interes" value="tec"> <label for="tec">Tecnología</label>
+                <input type="checkbox" id="arte" name="interes" value="arte"> <label for="arte">Arte</label>
+                <input type="checkbox" id="deporte" name="interes" value="deporte"> <label for="deporte">Deporte</label>
+            </div>
+
+            <button type="submit" id="btn-registro">Registrarse</button> </form>
+    </div>
+</body>
+</html>
